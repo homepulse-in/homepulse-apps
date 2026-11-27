@@ -1,0 +1,24 @@
+name: HomePulse
+version: "3.6.1"
+slug: homepulse
+description: Your home, in real time — the HomePulse app running on this box.
+url: https://github.com/homepulse-in/homepulse-apps
+arch:
+  - amd64
+  - aarch64
+image: ghcr.io/homepulse-in/homepulse-box-{arch}
+startup: application
+boot: auto
+homeassistant_api: true
+hassio_api: true
+hassio_role: manager
+ports:
+  8000/tcp: 80
+ports_description:
+  8000/tcp: HomePulse web app (open http://<box name>.local)
+webui: "http://[HOST]:[PORT:8000]"
+watchdog: "http://[HOST]:[PORT:8000]/api/health"
+options:
+  cloud_url: ""
+schema:
+  cloud_url: str?

@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.6.3
+
+- The full version number (for example v3.6.3) now shows in the app header, in Account and on the "Set up this box" screen.
+
 ## 3.6.1
 
 - The app now comes from the HomePulse organization (`homepulse-in`) instead of a personal account.
